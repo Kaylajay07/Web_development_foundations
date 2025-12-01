@@ -1,0 +1,175 @@
+
+/*all page styling*/
+* {
+    font-family: 'Arial';
+}
+
+a:hover{
+    color:red;
+}
+
+
+/*Resume styling*/
+#firstBody{
+    display: grid;
+    grid-template-areas: 
+        "head head head head head head head"
+        "nav main main main main main main"
+        "footer footer footer footer footer footer footer";    
+}
+
+#firstimage {
+    width: 15%;
+    justify-content: left;
+    border-radius: 50%;
+    width: 200px;
+    height: 250px;   
+}
+
+header{
+    color:white;
+    font-size: 65px;
+    background-color: rgb(81, 111, 156);
+    text-align: left;
+    grid-area: head;
+    padding: 10px;   
+}
+
+#summary {
+    font-size: 20px;
+    text-align: left;
+    float:left;
+    padding: 2px;
+}
+
+header h1 {
+    font-size: 100px;
+    text-align: right;
+}
+
+nav {
+    grid-area: nav;
+    background-color: rgb(147, 150, 150);
+    padding-left: 20px;
+    padding-top: 15px;   
+}
+
+#contactInfo {
+    width: 250px;
+    border: solid black 1px;
+    padding: 4px;
+}
+
+main {
+    grid-area: main;
+    background-color: rgb(224, 223, 223);
+    padding: 10px;   
+}
+
+
+footer {
+    grid-area: footer;
+    background-color: rgb(62, 62, 63);
+    padding: 4px;
+}
+
+td {
+    text-align: center;
+    height: 25px;
+}
+
+table{
+    width:100%;   
+}
+
+table, th, td { 
+    border: 1px solid black; 
+ } 
+
+
+.date {
+    color:white;
+}
+
+
+
+/*coverletter styling*/
+.secondBody header {
+    background-color: White;
+    text-align: center;
+    color:black;
+    text-align:center;
+    height:80px;
+    display:contents;
+}
+
+.secondNav {
+    background-color: white;
+    
+}
+
+.secondMain{
+    background-color: white;
+    padding-right:50px;
+}
+
+.secondFooter{
+    background-color: white;
+    
+}
+
+
+
+
+/*career goals styling*/
+.thirdBody{
+    display:grid;
+    grid-template-areas: 
+    "head head head head head head"
+    "nav nav nav main main main"
+    "footer footer footer main main main"
+    "footer footer footer main main main"
+    "footer footer footer main main main";  
+}
+
+.thirdHeader {
+    background-color: rgb(172, 154, 130);
+    height: 200px;
+    grid-area: head;
+    padding: 15px;
+}
+
+.thirdBody h1 {  
+    text-align:center;   
+}
+
+.thirdNav {
+    background-color: rgb(134, 111, 90);
+    grid-area: nav;
+    text-align: center;
+    padding:15px;
+    padding-top: 20px; 
+}
+
+.thirdMain{
+    background-color: rgb(94, 120, 85);
+    grid-area:main;
+    padding:30px;
+    text-align:center;
+   
+}
+
+.thirdFooter{
+    background-color: rgb(55, 76, 45);
+    grid-area: footer;
+    padding: 15px;
+}
+
+#secondImage{
+    display: flex;
+    justify-content: center;
+}
+
+#analystPic {
+    width: 35%;
+}
